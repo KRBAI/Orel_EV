@@ -1,0 +1,6 @@
+{
+  "name": "OREL EV — Smart EV Charging Network",
+  "description": "Sri Lanka's smart EV charging network, real-time OCPP 1.6-J and 13A smart socket control center, EV trip planner, and partner onboarding portal.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
